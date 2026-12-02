@@ -1,29 +1,28 @@
-/* AGADE — identidade editorial brasileira + acentos cromáticos 2027.
-   As tendências entram como acentos; não substituem a paleta proprietária aprovada.
-   Valores digitais são aproximações de tela, não equivalências oficiais de Coloro/Pantone/tintas. */
+/* AGADE — direção cromática 2027: tecnologia tropical.
+   Branco como base; Azul Luminoso e Sol da Meia-noite como identidade.
+   Aqua Splash e Pedra Natural como acentos. Códigos digitais são aproximações visuais. */
 .agade-experiment {
- --agade-page:#FFFAF2;
+ --agade-page:#FFFFFF;
  --agade-card:#FFFFFF;
- --agade-border:#D8CBBE;
- --agade-action-hover:#78434A;
- --agade-accent-text:#8D4939;
- --agade-deep-text:#2446A5;
- --agade-leaf-text:#49634D;
- --agade-ink:#45322F;
- --agade-muted:#6C625B;
- --agade-accent:#A95E46;
- --agade-soft:#F7F0E5;
- --agade-feature:#E5E9DC;
- --agade-highlight:#D4B85D;
- --agade-leaf:#56725B;
- --agade-deep:#102E90;
- --agade-caption:#665B53;
- --agade-footer:#342A2D;
- --agade-footer-text:#FFFAF2;
- --agade-newsletter:#F2E8DC;
- --agade-newsletter-text:#45322F;
- --agade-nav:#FFFAF2;
- /* Tendências 2027 — acentos digitais aproximados */
+ --agade-border:#E5E5EB;
+ --agade-action-hover:#293FA8;
+ --agade-accent-text:#3E55C8;
+ --agade-deep-text:#635764;
+ --agade-leaf-text:#465344;
+ --agade-ink:#292631;
+ --agade-muted:#706C76;
+ --agade-accent:#3E55C8;
+ --agade-soft:#F4F6F8;
+ --agade-feature:#EAF5F3;
+ --agade-highlight:#85CED1;
+ --agade-leaf:#AAB8A0;
+ --agade-deep:#635764;
+ --agade-caption:#706C76;
+ --agade-footer:#635764;
+ --agade-footer-text:#FFFFFF;
+ --agade-newsletter:#F5F8F8;
+ --agade-newsletter-text:#292631;
+ --agade-nav:#FFFFFF;
  --trend-luminous-blue:#3E55C8;
  --trend-aqua-splash:#85CED1;
  --trend-midnight-sun:#635764;
@@ -32,8 +31,6 @@
  background:var(--agade-page);
 }
 .agade-experiment {color-scheme:light;}
-@media(prefers-color-scheme:dark){:root:not([data-agade-theme="light"]) .agade-experiment{color-scheme:dark;}}
-:root[data-agade-theme="dark"] .agade-experiment{color-scheme:dark;}
 .agade-experiment input:not([type="checkbox"]):not([type="radio"]),
 .agade-experiment select,
 .agade-experiment textarea {
@@ -42,9 +39,11 @@
  border-color:var(--agade-border);
 }
 .agade-experiment input::placeholder,.agade-experiment textarea::placeholder{color:var(--agade-muted);}
-.agade-experiment .agade-header { background:var(--agade-nav);color:var(--agade-ink); }
-.agade-experiment .agade-topline {background:var(--agade-deep);}
-.agade-experiment .agade-mainnav {border-color:color-mix(in srgb,var(--agade-ink) 15%,transparent);}
+.agade-experiment .agade-header {background:var(--agade-nav);color:var(--agade-ink);}
+.agade-experiment .agade-topline {
+ background:linear-gradient(90deg,var(--trend-luminous-blue),var(--trend-aqua-splash) 68%,var(--trend-natural-stone));
+}
+.agade-experiment .agade-mainnav {border-color:color-mix(in srgb,var(--agade-ink) 14%,transparent);}
 .agade-experiment .agade-mobile-nav {background:var(--agade-nav);color:var(--agade-ink);}
 .agade-experiment .agade-mode-toggle:hover,
 .agade-experiment .agade-mode-toggle:focus-visible {background:var(--agade-feature);}
@@ -54,58 +53,43 @@
  position:relative;
 }
 .agade-experiment .agade-newsletter:before {
- content:"";
- position:absolute;top:0;left:0;right:0;height:4px;
- background:var(--trend-aqua-splash);
+ content:"";position:absolute;top:0;left:0;right:0;height:3px;
+ background:linear-gradient(90deg,var(--trend-luminous-blue),var(--trend-aqua-splash),var(--trend-natural-stone));
 }
-.agade-experiment .agade-newsletter-panel {
- border:1px solid currentColor;
- background:transparent;
-}
-.agade-experiment .agade-footer {
- background:var(--agade-footer);
- color:var(--agade-footer-text);
-}
+.agade-experiment .agade-newsletter-panel {border:1px solid currentColor;background:transparent;}
+.agade-experiment .agade-footer {background:var(--agade-footer);color:var(--agade-footer-text);}
 .agade-experiment .agade-footer-title {max-width:690px;text-wrap:balance;}
 .agade-experiment .agade-footer a {text-underline-offset:4px;}
 .agade-experiment .agade-footer a:hover {color:var(--trend-aqua-splash);}
 .agade-experiment .agade-home .agade-hero-title {text-wrap:balance;}
 .agade-experiment .agade-home img {filter:none;}
-/* Azul luminoso e aqua funcionam como sinais editoriais, nunca como grandes fundos concorrentes. */
 .agade-experiment a:not(.agade-footer a):hover {text-decoration-color:var(--trend-luminous-blue);}
-.agade-experiment :focus-visible {outline-color:var(--trend-luminous-blue);}
-.agade-experiment .agade-home .agade-hero-title span {color:var(--agade-accent);}
-:root[data-agade-theme="dark"] .agade-experiment .agade-hero-title span {color:#D7A18F;}
-@media(prefers-color-scheme:dark){:root:not([data-agade-theme="light"]) .agade-experiment .agade-hero-title span{color:#D7A18F;}}
-
-/* Dark mode: carvão neutro, não azul; tendências aparecem em tons suavizados. */
-@media (prefers-color-scheme:dark) {
- :root:not([data-agade-theme="light"]) .agade-experiment {
-  --agade-page:#151413;--agade-card:#22201E;--agade-border:#514A44;
-  --agade-action-hover:#A95E46;--agade-accent-text:#E1A18D;
-  --agade-deep-text:#AAB8F0;--agade-leaf-text:#B8C9AF;
-  --agade-ink:#F3EEE7;--agade-muted:#C9BFB5;
-  --agade-accent:#C17A60;--agade-soft:#211E1B;--agade-feature:#292B24;
-  --agade-highlight:#D8BD72;--agade-leaf:#789176;--agade-deep:#7185D8;
-  --agade-caption:#D0C7BE;--agade-footer:#0E0D0C;--agade-footer-text:#F3EEE7;
-  --agade-newsletter:#201D1A;--agade-newsletter-text:#F3EEE7;--agade-nav:#191715;
-  --trend-luminous-blue:#8292F0;--trend-aqua-splash:#79BFC2;
-  --trend-midnight-sun:#A99AAE;--trend-natural-stone:#AAB8A0;
- }
+.agade-experiment :focus-visible {outline-color:var(--trend-aqua-splash);}
+.agade-experiment .agade-home .agade-hero-title span {color:var(--trend-luminous-blue);}
+.agade-experiment .agade-home {
+ background-color:#FFFFFF;
+ background-image:radial-gradient(circle at 92% 10%,rgba(133,206,209,.13),transparent 24%),
+  radial-gradient(circle at 8% 88%,rgba(170,184,160,.12),transparent 25%);
+ transition:background-color .2s,color .2s;
 }
-:root[data-agade-theme="dark"] .agade-experiment {
- --agade-page:#151413;--agade-card:#22201E;--agade-border:#514A44;
- --agade-action-hover:#A95E46;--agade-accent-text:#E1A18D;
- --agade-deep-text:#AAB8F0;--agade-leaf-text:#B8C9AF;
- --agade-ink:#F3EEE7;--agade-muted:#C9BFB5;
- --agade-accent:#C17A60;--agade-soft:#211E1B;--agade-feature:#292B24;
- --agade-highlight:#D8BD72;--agade-leaf:#789176;--agade-deep:#7185D8;
- --agade-caption:#D0C7BE;--agade-footer:#0E0D0C;--agade-footer-text:#F3EEE7;
- --agade-newsletter:#201D1A;--agade-newsletter-text:#F3EEE7;--agade-nav:#191715;
- --trend-luminous-blue:#8292F0;--trend-aqua-splash:#79BFC2;
- --trend-midnight-sun:#A99AAE;--trend-natural-stone:#AAB8A0;
+/* Dark mode keeps a neutral charcoal canvas; no navy cast. */
+.dark .agade-experiment {
+ --agade-page:#151419;--agade-card:#211F26;--agade-border:#45414C;
+ --agade-action-hover:#A6B0F4;--agade-accent-text:#A6B0F4;
+ --agade-deep-text:#B9AABD;--agade-leaf-text:#C4D0BC;
+ --agade-ink:#F5F3F8;--agade-muted:#C1BDC9;
+ --agade-accent:#8998ED;--agade-soft:#292730;--agade-feature:#253331;
+ --agade-highlight:#79BFC2;--agade-leaf:#AAB8A0;--agade-deep:#A99BAA;
+ --agade-caption:#C1BDC9;--agade-footer:#0E0D12;--agade-footer-text:#F5F3F8;
+ --agade-newsletter:#211F26;--agade-newsletter-text:#F5F3F8;--agade-nav:#19171D;
+ --trend-luminous-blue:#8998ED;--trend-aqua-splash:#79BFC2;
+ --trend-midnight-sun:#A99BAA;--trend-natural-stone:#AAB8A0;
 }
-:root[data-agade-theme="dark"] .agade-experiment .agade-newsletter-panel {background:transparent;}
-@media(prefers-color-scheme:dark){:root:not([data-agade-theme="light"]) .agade-experiment .agade-newsletter-panel{background:transparent;}}
-.agade-experiment .agade-home {transition:background-color .2s,color .2s;}
-@media (prefers-reduced-motion:reduce){.agade-experiment .agade-home{transition:none;}}
+.dark .agade-experiment .agade-home {
+ background-color:#151419;
+ background-image:radial-gradient(circle at 92% 10%,rgba(121,191,194,.10),transparent 24%),
+  radial-gradient(circle at 8% 88%,rgba(170,184,160,.08),transparent 25%);
+}
+.dark .agade-experiment .agade-home .agade-hero-title span {color:#A6B0F4;}
+.dark .agade-experiment .agade-newsletter-panel {background:transparent;}
+@media(prefers-reduced-motion:reduce){.agade-experiment .agade-home{transition:none;}}
