@@ -1,28 +1,33 @@
-/* AGADE — laboratório visual reservado, aplicado somente à homepage e seu encerramento.
-   Light/dark respetam o sistema; alternância manual fica registrada no dispositivo.
-   Contrastes são requisitos de interface, não evidência de aumento de conversão. */
+/* AGADE — identidade editorial brasileira + acentos cromáticos 2027.
+   As tendências entram como acentos; não substituem a paleta proprietária aprovada.
+   Valores digitais são aproximações de tela, não equivalências oficiais de Coloro/Pantone/tintas. */
 .agade-experiment {
- --agade-page:#FFFFFF;
+ --agade-page:#FFFAF2;
  --agade-card:#FFFFFF;
- --agade-border:#B9CCD4;
- --agade-action-hover:#833849;
- --agade-accent-text:#B44F5E;
- --agade-deep-text:#17699D;
- --agade-leaf-text:#386B53;
- --agade-ink:#173F70;
- --agade-muted:#3F5667;
- --agade-accent:#B44F5E;
- --agade-soft:#F5FAFC;
- --agade-feature:#E6F0E5;
- --agade-highlight:#EFC85E;
- --agade-leaf:#386B53;
- --agade-deep:#17699D;
- --agade-caption:#476174;
- --agade-footer:#193E44;
- --agade-footer-text:#FFFFFF;
- --agade-newsletter:#F3F7F3;
- --agade-newsletter-text:#253E45;
- --agade-nav:#FFFFFF;
+ --agade-border:#D8CBBE;
+ --agade-action-hover:#78434A;
+ --agade-accent-text:#8D4939;
+ --agade-deep-text:#2446A5;
+ --agade-leaf-text:#49634D;
+ --agade-ink:#45322F;
+ --agade-muted:#6C625B;
+ --agade-accent:#A95E46;
+ --agade-soft:#F7F0E5;
+ --agade-feature:#E5E9DC;
+ --agade-highlight:#D4B85D;
+ --agade-leaf:#56725B;
+ --agade-deep:#102E90;
+ --agade-caption:#665B53;
+ --agade-footer:#342A2D;
+ --agade-footer-text:#FFFAF2;
+ --agade-newsletter:#F2E8DC;
+ --agade-newsletter-text:#45322F;
+ --agade-nav:#FFFAF2;
+ /* Tendências 2027 — acentos digitais aproximados */
+ --trend-luminous-blue:#3E55C8;
+ --trend-aqua-splash:#85CED1;
+ --trend-midnight-sun:#635764;
+ --trend-natural-stone:#AAB8A0;
  color:var(--agade-ink);
  background:var(--agade-page);
 }
@@ -48,11 +53,10 @@
  color:var(--agade-newsletter-text);
  position:relative;
 }
-/* Um único traço goiaba; verde e amarelo são acentos separados, não uma bandeira. */
 .agade-experiment .agade-newsletter:before {
  content:"";
  position:absolute;top:0;left:0;right:0;height:4px;
- background:#B44F5E;
+ background:var(--trend-aqua-splash);
 }
 .agade-experiment .agade-newsletter-panel {
  border:1px solid currentColor;
@@ -64,30 +68,42 @@
 }
 .agade-experiment .agade-footer-title {max-width:690px;text-wrap:balance;}
 .agade-experiment .agade-footer a {text-underline-offset:4px;}
-.agade-experiment .agade-footer a:hover {color:#EFC85E;}
+.agade-experiment .agade-footer a:hover {color:var(--trend-aqua-splash);}
 .agade-experiment .agade-home .agade-hero-title {text-wrap:balance;}
 .agade-experiment .agade-home img {filter:none;}
+/* Azul luminoso e aqua funcionam como sinais editoriais, nunca como grandes fundos concorrentes. */
+.agade-experiment a:not(.agade-footer a):hover {text-decoration-color:var(--trend-luminous-blue);}
+.agade-experiment :focus-visible {outline-color:var(--trend-luminous-blue);}
+.agade-experiment .agade-home .agade-hero-title span {color:var(--agade-accent);}
+:root[data-agade-theme="dark"] .agade-experiment .agade-hero-title span {color:#D7A18F;}
+@media(prefers-color-scheme:dark){:root:not([data-agade-theme="light"]) .agade-experiment .agade-hero-title span{color:#D7A18F;}}
 
-:root[data-agade-theme="dark"] .agade-experiment .agade-hero-title span {color:#F4A5A9;}
-@media(prefers-color-scheme:dark){:root:not([data-agade-theme="light"]) .agade-experiment .agade-hero-title span{color:#F4A5A9;}}
-
-/* Dark não é uma inversão do light: carvão neutro sem fundos azulados,
-   acentos claros para manter hierarquia e fotografia em cores naturais. */
+/* Dark mode: carvão neutro, não azul; tendências aparecem em tons suavizados. */
 @media (prefers-color-scheme:dark) {
  :root:not([data-agade-theme="light"]) .agade-experiment {
-  --agade-page:#121212;--agade-card:#202020;--agade-border:#626262;--agade-action-hover:#8F3444;--agade-accent-text:#F4A5A9;--agade-deep-text:#95D4F4;--agade-leaf-text:#B3D6B2;--agade-ink:#F3F3F1;--agade-muted:#CBCBC9;
-  --agade-accent:#B34859;--agade-soft:#1B1B1B;--agade-feature:#242424;
-  --agade-highlight:#D8B85C;--agade-leaf:#386B53;--agade-deep:#2F6E9C;
-  --agade-caption:#D1D1CF;--agade-footer:#0E0E0E;--agade-footer-text:#F3F3F1;
-  --agade-newsletter:#1A1A1A;--agade-newsletter-text:#F3F3F1;--agade-nav:#171717;
+  --agade-page:#151413;--agade-card:#22201E;--agade-border:#514A44;
+  --agade-action-hover:#A95E46;--agade-accent-text:#E1A18D;
+  --agade-deep-text:#AAB8F0;--agade-leaf-text:#B8C9AF;
+  --agade-ink:#F3EEE7;--agade-muted:#C9BFB5;
+  --agade-accent:#C17A60;--agade-soft:#211E1B;--agade-feature:#292B24;
+  --agade-highlight:#D8BD72;--agade-leaf:#789176;--agade-deep:#7185D8;
+  --agade-caption:#D0C7BE;--agade-footer:#0E0D0C;--agade-footer-text:#F3EEE7;
+  --agade-newsletter:#201D1A;--agade-newsletter-text:#F3EEE7;--agade-nav:#191715;
+  --trend-luminous-blue:#8292F0;--trend-aqua-splash:#79BFC2;
+  --trend-midnight-sun:#A99AAE;--trend-natural-stone:#AAB8A0;
  }
 }
 :root[data-agade-theme="dark"] .agade-experiment {
- --agade-page:#121212;--agade-ink:#F3F3F1;--agade-muted:#CBCBC9;
- --agade-accent:#B34859;--agade-soft:#1B1B1B;--agade-feature:#242424;
- --agade-highlight:#D8B85C;--agade-leaf:#386B53;--agade-deep:#2F6E9C;
- --agade-caption:#D1D1CF;--agade-footer:#0E0E0E;--agade-footer-text:#F3F3F1;
- --agade-newsletter:#1A1A1A;--agade-newsletter-text:#F3F3F1;--agade-nav:#171717;
+ --agade-page:#151413;--agade-card:#22201E;--agade-border:#514A44;
+ --agade-action-hover:#A95E46;--agade-accent-text:#E1A18D;
+ --agade-deep-text:#AAB8F0;--agade-leaf-text:#B8C9AF;
+ --agade-ink:#F3EEE7;--agade-muted:#C9BFB5;
+ --agade-accent:#C17A60;--agade-soft:#211E1B;--agade-feature:#292B24;
+ --agade-highlight:#D8BD72;--agade-leaf:#789176;--agade-deep:#7185D8;
+ --agade-caption:#D0C7BE;--agade-footer:#0E0D0C;--agade-footer-text:#F3EEE7;
+ --agade-newsletter:#201D1A;--agade-newsletter-text:#F3EEE7;--agade-nav:#191715;
+ --trend-luminous-blue:#8292F0;--trend-aqua-splash:#79BFC2;
+ --trend-midnight-sun:#A99AAE;--trend-natural-stone:#AAB8A0;
 }
 :root[data-agade-theme="dark"] .agade-experiment .agade-newsletter-panel {background:transparent;}
 @media(prefers-color-scheme:dark){:root:not([data-agade-theme="light"]) .agade-experiment .agade-newsletter-panel{background:transparent;}}
