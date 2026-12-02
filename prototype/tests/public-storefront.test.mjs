@@ -180,9 +180,10 @@ test('all public pages use shared AGADE surfaces and the global theme selector',
  assert.match(nav,/agade-mode-toggle/);
  assert.doesNotMatch(nav,/solarHome&&<button/);
  const css=readFileSync(new URL('../src/styles/agade-preview.css',import.meta.url),'utf8');
- assert.match(css,/--agade-page:#121212/);
- assert.match(css,/--agade-card:#202020/);
- assert.match(css,/--agade-accent-text:#F4A5A9/);
+ assert.match(css,/--agade-page:#FFFFFF/);
+ assert.match(css,/--agade-card:#FFFFFF/);
+ assert.match(css,/--agade-accent-text:#3E55C8/);
+ assert.match(css,/:root\[data-agade-theme="dark"\] \.agade-experiment/);
  for(const page of ['Storefront','About','Guide','Help','Policies','Privacy','Account','Product','NewsletterUnsubscribe']){
   const content=src('pages/'+page+'.tsx');
   assert.match(content,/var\(--agade-/);
