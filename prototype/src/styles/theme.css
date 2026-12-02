@@ -2,20 +2,20 @@
 
 :root {
   --font-size: 16px;
-  --background: #fffaf2;
-  --foreground: #45322f;
+  --background: #ffffff;
+  --foreground: #292631;
   --card: #ffffff;
   --card-foreground: #000000;
   --popover: #ffffff;
   --popover-foreground: #000000;
-  --primary: #102e90;
+  --primary: #3e55c8;
   --primary-foreground: #ffffff;
-  --secondary: #f0dfcf;
-  --secondary-foreground: #000000;
-  --muted: #f5f5f5;
-  --muted-foreground: #666666;
-  --accent: #a95e46;
-  --accent-foreground: #ffffff;
+  --secondary: #85ced1;
+  --secondary-foreground: #173a40;
+  --muted: #f4f6f8;
+  --muted-foreground: #706c76;
+  --accent: #aab8a0;
+  --accent-foreground: #26382a;
   --destructive: #d4183d;
   --destructive-foreground: #ffffff;
   --border: rgba(0, 0, 0, 0.1);
@@ -24,7 +24,7 @@
   --switch-background: #cbced4;
   --font-weight-medium: 500;
   --font-weight-normal: 400;
-  --ring: rgba(165, 79, 57, 0.32);
+  --ring: rgba(62, 85, 200, 0.35);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -42,11 +42,12 @@
   
   /* Paleta editorial AGADE — brasilidade quente. */
   --agade-terracota: #a95e46;
-  --agade-sand: #fffaf2;
-  --agade-cream: #f7f0e5;
-  --agade-leaf: #56725b;
-  --agade-wine: #785254;
-  --agade-blue: #102e90;
+  --agade-sand: #ffffff;
+  --agade-cream: #f4f6f8;
+  --agade-leaf: #aab8a0;
+  --agade-wine: #635764;
+  --agade-blue: #3e55c8;
+  --agade-aqua: #85ced1;
 
   /* Brand-specific variables */
   --font-serif: 'Playfair Display', serif;
@@ -55,25 +56,25 @@
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.145 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
+  --background: #151419;
+  --foreground: #f5f3f8;
+  --card: #211f26;
+  --card-foreground: #f5f3f8;
+  --popover: #211f26;
+  --popover-foreground: #f5f3f8;
+  --primary: #8998ed;
+  --primary-foreground: #151419;
+  --secondary: #29484a;
+  --secondary-foreground: #d7f2f1;
+  --muted: #292730;
+  --muted-foreground: #c1bdc9;
+  --accent: #354035;
+  --accent-foreground: #e4ebdf;
   --destructive: oklch(0.396 0.141 25.723);
   --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.439 0 0);
+  --border: #45414c;
+  --input: #292730;
+  --ring: #8998ed;
   --font-weight-medium: 500;
   --font-weight-normal: 400;
   --chart-1: oklch(0.488 0.243 264.376);
