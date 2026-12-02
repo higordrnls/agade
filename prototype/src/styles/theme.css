@@ -42,12 +42,12 @@
   
   /* Paleta editorial AGADE — brasilidade quente. */
   --agade-terracota: #a95e46;
-  --agade-sand: #ffffff;
-  --agade-cream: #f4f6f8;
+  --agade-sand: #151419;
+  --agade-cream: #292730;
   --agade-leaf: #aab8a0;
-  --agade-wine: #635764;
-  --agade-blue: #3e55c8;
-  --agade-aqua: #85ced1;
+  --agade-wine: #a99baa;
+  --agade-blue: #8998ed;
+  --agade-aqua: #79bfc2;
 
   /* Brand-specific variables */
   --font-serif: 'Playfair Display', serif;
