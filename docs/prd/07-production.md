@@ -390,3 +390,18 @@ O módulo será considerado concluído quando:
 - falhas gerarem novas tentativas sem perda de histórico;
 - inspeções aprovarem ou rejeitarem peças;
 - todos os eventos permanecerem rastreáveis.
+
+
+---
+
+## Superseding operating-model note — 2026-12-16
+
+The factory/MES model above assumes AGADE owns printers, filament batches, production jobs, operators, and internal manufacturing capacity. This is not the current operating model and must not be implemented as if AGADE owned an industrial production facility.
+
+Current direction: AGADE develops the product and CAD; 3D printing is outsourced; optical assembly/lens supply are intended to be outsourced to a qualified optical partner. AGADE remains the intended seller and manages the commercial relationship, order coordination, quality acceptance, fulfillment, returns, and customer relationship. Raft is only a candidate printing provider: three historical PETG prototypes exist, but no contract, price, material, or capacity is approved. The proposed quotation is non-binding and is not purchase authorization.
+
+A supplier-oriented control record may track provider, quoted material/color, actual weight, price per gram and per unit, finishing, MOQ, lead time, repeatability, hardware/channel observations, batch identifier, inspection, rework, and release decision. This is a suggested future control model, not a confirmed supplier schema.
+
+Production strategy remains undecided: PRDs describe made-to-order after payment, while planning records also contemplate small pre-produced batches and limited inventory. Preserve this conflict pending founder decision. No new print is authorized before CAD correction of simultaneous temple closure and confirmation of hardware and lens channel. Cash reported 16/12/2026 is R$0; no spending authorized.
+
+See ../decisions/2026-12-16-current-state-and-conflicts.md.
