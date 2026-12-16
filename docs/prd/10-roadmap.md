@@ -336,3 +336,19 @@ Com este documento conclui-se oficialmente a documentação funcional da versão
 A partir deste ponto, a evolução do projeto deverá ocorrer prioritariamente através da implementação, validação prática, abertura de Issues, novos ADRs quando necessários e evolução incremental do código.
 
 A arquitetura passa a ser validada pela implementação, e não pela documentação.
+
+
+---
+
+## Superseding launch schedule — 2026-12-16
+
+April 2027 is the official target for the first commercial launch, conditional on passing product, operational, legal, and financial gates. It is not a launch-at-any-cost commitment. The prior May 2027 target and 06/05/2027 Drop 001 date are historical and superseded. The go/no-go previously placed on 30/04/2027 must move to **the end of March 2027**.
+
+### Revised milestones
+- **December 2026:** no-cost CAD correction, non-binding supplier quotation, await Health Surveillance response, reconcile documentation.
+- **January 2027:** seek to close P01 geometry; physical prototype only if later authorized and financially viable; founder-led communication once a presentable physical frame exists.
+- **February 2027:** physical, optical, ergonomic, supplier, assembly, and regulatory validation.
+- **March 2027:** actual quoted costs in the canonical Google Sheet; determine price/margin; close checkout, payment, shipping, invoicing, returns, warranty, catalog, and prescription-data workflows; go/no-go by month end.
+- **April 2027:** launch only if all critical gates are approved; otherwise postpone.
+
+Cash reported 16/12/2026 is R$0 and no spending is authorized. Do not schedule paid prototype work as committed delivery. No supplier price, lead time, MOQ, material, or capacity may be invented. See ../decisions/2026-12-16-current-state-and-conflicts.md.
