@@ -75,3 +75,12 @@ This repository was originally presented as a fictional portfolio/concept projec
 **Existing backend-related artifacts:** Supabase migrations, newsletter Edge Functions, Supabase catalog read path.
 
 **Not yet confirmed operational:** production-grade authentication/access controls, Mercado Pago checkout/webhooks, shipping integrations, invoicing/tax workflow, order and outsourced-production coordination, returns, warranty, and customer-support workflows.
+
+
+
+## Founder decisions confirmed — 16 December 2026
+
+- **Production strategy:** small pre-produced batches (small series), not exclusively made-to-order after payment. Batch quantities and replenishment rules are not defined; they depend on P01 validation, supplier quotations, and available capital. No production spending is authorized while reported cash is R$0.
+- **April catalog:** not defined. January 2027 is first the planned P01 test; the assortment will be considered after its results. Do not infer a number of models, colors, or SKUs from conceptual brandbook material.
+- **AGADE RE:TURN:** the initial 10% return coupon is approved. The prior site concept and previously discussed mechanics remain the basis; Carteira Verde and kg-to-discount are not current policy.
+- **Regulatory:** the formal consultation remains awaiting response.
