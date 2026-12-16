@@ -358,3 +358,11 @@ This PRD contains historical rules for Carteira Verde and a made-to-order produc
 - **Finance:** use only the canonical Google Sheet for suppliers, SKUs, costs, and scenarios: https://docs.google.com/spreadsheets/d/1LXnACGbYA642f9MSwvV7pNQN-HCToPWW_o9xPi09wgc/edit. No parallel spreadsheet. Unquoted values remain pending.
 
 See ../decisions/2026-12-16-current-state-and-conflicts.md. Historical sections remain for traceability, not as automatic authorization to implement.
+
+
+
+## Founder decision — production and RE:TURN (2026-12-16)
+
+The founder has confirmed that initial production will use **small pre-produced batches (small series)**, not exclusively made-to-order after payment. Therefore the historical rule “Nenhuma armação é produzida antes da confirmação do pagamento” is superseded. The PRD must eventually be revised so inventory represents actual finished/accepted stock and replenishment is batch-based. Batch quantities and reorder thresholds remain undefined and must be grounded in P01 validation, supplier quotations, and available capital. No production spending is authorized while cash is R$0.
+
+AGADE RE:TURN's initial **10% return coupon is approved**. Preserve the previously discussed site concept and mechanics as the program basis. Carteira Verde, kg credits, and the progressive/50% discount mechanism are not current policy. Operational eligibility, receipt/registration and coupon issuance should follow the existing approved site concept; do not invent additional benefits or change the 10% initial benefit.
