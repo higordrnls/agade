@@ -344,3 +344,25 @@ Qualquer alteração funcional futura deverá atualizar este documento antes da 
 
 **Changelog:**
 - **v1.1** — Corrigida a seção "Estados do pedido": separado o status comercial (`ORDERS.status`) do status de fabricação (`PRODUCTION_ORDERS.status`, ver PRD 07), e adicionado o estado `expired` ao fluxo formal (já existia em prosa, mas não no diagrama).
+
+
+---
+
+## Superseding governance note — 2026-12-16
+
+This PRD contains historical rules for Carteira Verde and a made-to-order production assumption. Apply these qualifications:
+
+- **Circularity:** Carteira Verde is not the current policy. Current direction is AGADE RE:TURN, with a proposed fixed 10% coupon after physical receipt and registration of a returned frame. This is not yet an approved commercial policy. No kg conversion or 50% discount cap is currently authorized.
+- **Production model:** this PRD says frames are produced only after payment. Other planning records contemplate small pre-produced batches and limited owned inventory. The conflict is unresolved; founder decision required. Do not implement final inventory logic, lead times, or customer promises until decided.
+- **Seller and suppliers:** AGADE intends to be the seller and invoice the consumer. Printing and optical assembly are outsourced.
+- **Finance:** use only the canonical Google Sheet for suppliers, SKUs, costs, and scenarios: https://docs.google.com/spreadsheets/d/1LXnACGbYA642f9MSwvV7pNQN-HCToPWW_o9xPi09wgc/edit. No parallel spreadsheet. Unquoted values remain pending.
+
+See ../decisions/2026-12-16-current-state-and-conflicts.md. Historical sections remain for traceability, not as automatic authorization to implement.
+
+
+
+## Founder decision — production and RE:TURN (2026-12-16)
+
+The founder has confirmed that initial production will use **small pre-produced batches (small series)**, not exclusively made-to-order after payment. Therefore the historical rule “Nenhuma armação é produzida antes da confirmação do pagamento” is superseded. The PRD must eventually be revised so inventory represents actual finished/accepted stock and replenishment is batch-based. Batch quantities and reorder thresholds remain undefined and must be grounded in P01 validation, supplier quotations, and available capital. No production spending is authorized while cash is R$0.
+
+AGADE RE:TURN's initial **10% return coupon is approved**. Preserve the previously discussed site concept and mechanics as the program basis. Carteira Verde, kg credits, and the progressive/50% discount mechanism are not current policy. Operational eligibility, receipt/registration and coupon issuance should follow the existing approved site concept; do not invent additional benefits or change the 10% initial benefit.

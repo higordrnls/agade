@@ -429,3 +429,14 @@ Relaciona-se diretamente com:
 Versão **1.0**
 
 Este documento define oficialmente o funcionamento do checkout e do ciclo de pedidos da plataforma Agadê.
+
+
+---
+
+## Superseding operational-readiness note — 2026-12-16
+
+This PRD is a specification, not evidence that checkout is implemented or operational. Mercado Pago integration, payment/webhook verification, shipping calculation, invoicing, return handling (including customized prescription-lens orders), warranty workflow, and prescription-data collection/processing remain operationally open until separately implemented, tested, and legally reviewed.
+
+The current seller model is AGADE as seller to the consumer and invoice issuer, with printing and optical assembly outsourced. The production/stock model remains unresolved: this PRD's payment-first workflow is consistent with made-to-order production, while other planning records contemplate small pre-produced batches. Do not treat inventory availability, lead time, or production trigger as final until the founder decides.
+
+The required authenticated-account checkout is a documented product decision, but should be reviewed against launch conversion needs before implementation is frozen. See ../decisions/2026-12-16-current-state-and-conflicts.md.

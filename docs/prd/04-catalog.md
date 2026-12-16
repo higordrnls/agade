@@ -310,3 +310,14 @@ Relaciona-se diretamente com:
 Versão **1.0**
 
 Este documento estabelece a estrutura oficial do catálogo da Agadê para o MVP.
+
+
+---
+
+## Superseding product-scope note — 2026-12-16
+
+The Brandbook's 12-model Drop 01 / 24-model total / 96-SKU concept is historical conceptual catalog material. It does not represent validated products, approved SKUs, available inventory, or the April 2027 launch assortment.
+
+The current initial product platform is **P01** only: aesthetic reference P01 v0.2, technical reference P01 v1.3. The octagonal Pulso concept is not an approved evolution. Product quantity, variants, colors, and assortment for launch remain undecided and must follow physical and operational validation. Do not activate conceptual renders as purchasable catalog entries.
+
+See ../decisions/2026-12-16-current-state-and-conflicts.md.
