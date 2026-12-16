@@ -65,3 +65,25 @@ Checkout, payment, shipping, invoicing, returns for customized prescription prod
 | Circularity | Carteira Verde | RE:TURN proposal | Old wallet not current policy |
 | Public identity | Fictional portfolio project | Real venture in development | Timing of public transition pending |
 | Manufacturing | Internal MES / owned printers | Outsourced printing | PRD 07 must be revised |
+
+
+
+## Founder decisions confirmed — follow-up to 2026-12-16 update
+
+1. **Production strategy resolved:** launch production will use small pre-produced batches (small series), not exclusively made-to-order after payment. PRD 03's “no frame produced before payment” rule is superseded. Batch sizes and quantities are not yet defined and must be based on physical validation, actual quotations, and available capital. No production spending is authorized while cash is R$0.
+2. **Launch assortment:** no April 2027 catalog is defined. January 2027 is first the planned test of P01. The product and its validation results will inform any later catalog decision. Do not promise a number of models, colors, or SKUs.
+3. **AGADE RE:TURN:** the initial 10% return coupon is approved. Preserve the previously discussed site concept and mechanics as the basis for the program; do not revive Carteira Verde or the progressive kg-to-discount formula. Operational/legal wording and exact eligibility/activation steps should match the prior site content and be checked before publishing; the 10% initial benefit is the current approved decision.
+4. **Regulatory:** still awaiting the response from Uberlândia Health Surveillance. No classification inferred or approved.
+
+### Clarification of two previously listed pending items
+- Public README/site positioning: this is about replacing the old “fictional portfolio project” wording with a truthful description of AGADE as a real venture in development, and deciding when to make broader public launch communications. It does not mean hiding or deleting the public repository. Timing/coordination with INPI remains a separate founder decision.
+- Supplier homologation: this means deciding whether Raft (or another printer) is acceptable for recurring production after reviewing quotation, material, repeatability, quality, lead time, and capacity. The quotation itself is non-binding. Raft is not yet approved/homologated, and no purchase is authorized.
+
+## Updated conflict register
+
+| Topic | Historical/documented state | Current founder decision | Remaining |
+|---|---|---|---|
+| Production | Made-to-order after payment | Small pre-produced batches | Batch quantities and replenishment rules |
+| Catalog | 12 models / 96 SKUs / Pulso | No April catalog defined; test P01 in Jan first | Assortment after P01 validation |
+| Circularity | Carteira Verde | RE:TURN initial 10% coupon approved | Operational copy and implementation details from prior site |
+| Regulatory | Multiple possible classifications | Consultation sent 16/12 | Await official response |
