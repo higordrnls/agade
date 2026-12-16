@@ -405,3 +405,9 @@ A supplier-oriented control record may track provider, quoted material/color, ac
 Production strategy remains undecided: PRDs describe made-to-order after payment, while planning records also contemplate small pre-produced batches and limited inventory. Preserve this conflict pending founder decision. No new print is authorized before CAD correction of simultaneous temple closure and confirmation of hardware and lens channel. Cash reported 16/12/2026 is R$0; no spending authorized.
 
 See ../decisions/2026-12-16-current-state-and-conflicts.md.
+
+
+
+## Founder decision — production strategy (2026-12-16)
+
+The founder has resolved the production-model conflict: AGADE's initial operating strategy is **small pre-produced batches (small series)**, rather than exclusively producing only after each payment. This supersedes the made-to-order assumption in this PRD and the “no frame before payment” rule in PRD 03. Batch quantities, replenishment thresholds, and inventory levels remain undefined until P01 is tested and actual supplier quotations and available capital are known. The production provider remains outsourced; no owned industrial equipment. No print purchase or production spending is authorized now (reported cash R$0).
