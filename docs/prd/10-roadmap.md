@@ -352,3 +352,9 @@ April 2027 is the official target for the first commercial launch, conditional o
 - **April 2027:** launch only if all critical gates are approved; otherwise postpone.
 
 Cash reported 16/12/2026 is R$0 and no spending is authorized. Do not schedule paid prototype work as committed delivery. No supplier price, lead time, MOQ, material, or capacity may be invented. See ../decisions/2026-12-16-current-state-and-conflicts.md.
+
+
+
+## Founder decision — P01 test before catalog (2026-12-16)
+
+No catalog for April 2027 has been defined. January 2027 is first intended for testing P01; the April assortment, model count, colors, and SKUs must be decided only after reviewing the P01 test and subsequent validation. Do not carry the conceptual 12-model / 96-SKU brandbook catalog into launch assumptions.
